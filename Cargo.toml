@@ -1,6 +1,8 @@
 [package]
+authors = ["Violet<yujianghao1117@qq.com>"]
 name = "rRedis"
 version = "0.1.0"
 edition = "2024"
+readme = "README.md"
 
 [dependencies]

@@ -1,6 +1,6 @@
 # rRedis
 
-This is a learning project to implement a Redis client in Rust. And we will follow [Build Your Own Redis with C/C++](https://build-your-own.org/redis/#table-of-contents). Though the original project is in C/C++, we will implement it in Rust to learn Rust and also to see how the implementation differs in Rust.
+This is a learning project to implement a Redis server and client in Rust. And we will follow [Build Your Own Redis with C/C++](https://build-your-own.org/redis/#table-of-contents). Though the original project is in C/C++, we will implement it in Rust to learn Rust and also to see how the implementation differs in Rust.
 
 ## Learning Topics
 

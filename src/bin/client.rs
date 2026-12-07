@@ -1,4 +1,4 @@
-use std::{io::{Read, Write}};
+use std::io::{Read, Write};
 use std::string::String;
 fn main() -> std::io::Result<()> {
     let mut stream = std::net::TcpStream::connect("127.0.0.1:8080")?;
@@ -9,7 +9,7 @@ fn main() -> std::io::Result<()> {
         Ok(_) => {
             let response = String::from_utf8_lossy(&buffer);
             println!("Received response: {}", response);
-        },
+        }
         Err(e) => {
             eprintln!("Failed to read from server: {}", e);
         }
